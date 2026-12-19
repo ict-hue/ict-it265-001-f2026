@@ -5,4 +5,4 @@ Game: (https://hwask.itch.io/bioslam), password is "biomass"
 
 Repository: (https://github.com/hwask-sys/Bioslam), collaboration sent
 
-GDD: ()
+GDD: (https://ict-hue.github.io/ict-it265-001-f2026/GDD)
